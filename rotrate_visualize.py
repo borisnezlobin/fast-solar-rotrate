@@ -29,7 +29,7 @@ def flatten_dict(d):
     return np.array(x), np.array(y)
 
 def poly_fit(x, *args):
-    return sum(a * x**i for i, a in enumerate(args))
+    return sum(a * x**(i * 2) for i, a in enumerate(args))
 
 def poly_str(coeffs):
     def format_coef(c):
@@ -150,4 +150,4 @@ def visualize_rotrate(num_degrees=3):
     plt.show()
 
 if __name__ == "__main__":
-    visualize_rotrate(7)
+    visualize_rotrate(3)
